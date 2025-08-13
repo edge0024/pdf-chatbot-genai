@@ -27,7 +27,7 @@ This is my **first Generative AI hands-on project**, built after earning the **"
 
 ```bash
 # Clone the repository
-git clone https://github.com/your-username/pdf-chatbot-genai.git
+git clone https://github.com/edge0024/pdf-chatbot-genai.git
 cd pdf-chatbot-genai
 
 # Install dependencies
